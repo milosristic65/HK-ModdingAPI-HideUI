@@ -1,4 +1,4 @@
-﻿using GlobalEnums;
+using GlobalEnums;
 using UnityEngine;
 
 // ReSharper disable All
@@ -34,6 +34,8 @@ namespace Modding
         /// </summary>
         public void OnGUI()
         {
+            if (!ModConstants.ENABLE_MOD_UI_DRAW) return;
+
             if (UIManager.instance == null)
             {
                 return;

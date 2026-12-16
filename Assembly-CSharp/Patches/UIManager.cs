@@ -83,7 +83,9 @@ namespace Modding.Patches
 
             if (_instance != this)
                 return;
-            
+
+            if (!ModConstants.ENABLE_MOD_UI_DRAW) return;
+
             var dlc = transform.Find("UICanvas/MainMenuScreen/TeamCherryLogo/Hidden_Dreams_Logo").gameObject;
 
             var clone = Instantiate(dlc, dlc.transform.parent);
